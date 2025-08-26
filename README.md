@@ -10,6 +10,7 @@ I am a Product Designer and Engineer, currently working at [@ComposioHQ](https:/
 - ProductHunt [producthunt.com/@haxzie](https://producthunt.com/@haxzie)
 
 ### What I am building right now :wrench: 
+- [Clinic](https://clinic.sh) - A minimal API Client on the browser
 - [Sequel](https://sequel.sh) - AI Data analyst and text-to-sql tool
 - [Apico](https://apico.dev) - NoCode API proxy and development tool
 - [PGLite Editor](https://pgsql.sequel.sh) - In Browser PostgreSQL editor
