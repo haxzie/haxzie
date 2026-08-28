@@ -10,9 +10,9 @@ I am a Product Designer and Engineer, currently working at [@ComposioHQ](https:/
 - ProductHunt [producthunt.com/@haxzie](https://producthunt.com/@haxzie)
 
 ### What I am building right now :wrench: 
-- [Clinic](https://clinic.sh) - A minimal API Client on the browser
+- [Prequel](https://prequel.sh) - Create cinematic screen recordings from Mac
+- [GenMotion](https://genmotion.dev) - AI Motion Graphics Editor powered by Claude Code
 - [Sequel](https://sequel.sh) - AI Data analyst and text-to-sql tool
-- [Apico](https://apico.dev) - NoCode API proxy and development tool
 - [PGLite Editor](https://pgsql.sequel.sh) - In Browser PostgreSQL editor
 - [Krata](https://krata.app) - Opensource geojson editor and mapmaker similar to Figma
 
